@@ -1,0 +1,5 @@
+OBJS/
+*.o
+search
+grid
+astar
