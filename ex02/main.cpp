@@ -3,7 +3,10 @@
 #include <vector>
 #include "Grid.hpp"
 
-static int	manhattanDist(Cell a, Cell b) { return ((b.x - a.x) + (b.y - a.y)); }
+static int	manhattanDist(Cell a, Cell b)
+{
+	return (std::abs(b.x - a.x) + std::abs(b.y - a.y));
+}
 
 int	main(int argc, char* argv[])
 {
