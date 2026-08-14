@@ -3,6 +3,7 @@
 #include <vector>
 #include <algorithm>
 
+//O(log n)
 static int	binarySearch(const std::vector<int>& v, int target)
 {
 	int	min = 0;

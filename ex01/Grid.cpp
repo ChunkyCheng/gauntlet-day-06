@@ -56,6 +56,7 @@ Cell	Grid::start(void) const { return (find('S')); }
 
 Cell	Grid::goal(void) const { return (find('G')); }
 
+//O(n)
 Cell	Grid::find(char target) const
 {
 	for (int y = 0; y < (int)m_map.size(); ++y)

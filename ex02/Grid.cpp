@@ -11,6 +11,7 @@ Grid::~Grid(void)
 {
 }
 
+//O(Elog V) if h just returns 0 (Dijkstra)
 std::vector<Cell>	Grid::astar(int (*h)(Cell, Cell))
 {
 	Cell												start = this->start();
